@@ -10,7 +10,7 @@ Grab:
 
 As you work, you can request the components you need from the TAs at the component table.
 
-To find out what you need, refer to the **B**ill **O**f **M**aterials [here](https://github.com/ECE-196/DevBoard/BOM.xlsx).
+To find out what you need, refer to the **B**ill **O**f **M**aterials [here](https://github.com/ECE-196/DevBoard/blob/main/BOM.xlsx).
 
 # Step 3
 
