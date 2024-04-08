@@ -16,7 +16,11 @@ Grab:
 
 ![](images/equipment.png)
 
-Write your initials in sharpie on the back of the PCB so you don't get it mixed up with other students in some later steps.
+## Important
+
+**Write your initials in sharpie on the back of the PCB so you don't get it mixed up with other students in some later steps.**
+
+---
 
 You may first need to clean the stencil if it has solder paste on either side. To do this you will need
 isopropyl alcohol (found in Envision), and a paper towel. After wetting the paper towel with the alcohol,
